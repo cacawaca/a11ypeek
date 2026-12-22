@@ -1,0 +1,36 @@
+{
+  "name": "a11ypeek",
+  "version": "0.1.0",
+  "description": "Static accessibility check for HTML: missing alt, labels and names, broken ARIA, clickable divs, disabled zoom. Each finding cites WCAG 2.2 and a fix.",
+  "type": "module",
+  "bin": {
+    "a11ypeek": "bin/a11ypeek.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "aria",
+    "html",
+    "linter",
+    "ai",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/a11ypeek.git"
+  }
+}
