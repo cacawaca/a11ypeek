@@ -1,5 +1,7 @@
 # a11ypeek
 
+![a11ypeek: ошибки доступности в HTML и как их исправить](docs/cover.svg)
+
 **Страница от ИИ выглядит нормально, но без мыши или со скринридером ею не воспользоваться. a11ypeek читает HTML и показывает очевидные причины.**
 
 [English version](README.md)
@@ -86,5 +88,20 @@ curl -s https://example.com | npx github:cacawaca/a11ypeek -
 Похожее: [axe-core](https://github.com/dequelabs/axe-core) и [pa11y](https://github.com/pa11y/pa11y) проверяют готовую страницу в настоящем браузере и находят больше, в том числе контраст. В серьёзном проекте нужны они. [HTML-validate](https://gitlab.com/html-validate/html-validate) заодно проверяет корректность HTML. a11ypeek нужен для быстрого взгляда до этого, когда есть только файл.
 
 ## Лицензия
+
+<!-- family -->
+## Другие инструменты
+
+Маленькие, без зависимостей, каждый делает одно дело.
+
+| | |
+| :- | :- |
+| **Экономия токенов** | [bigreads](https://github.com/cacawaca/bigreads) · [cachebreak](https://github.com/cacawaca/cachebreak) · [codeskim](https://github.com/cacawaca/codeskim) · [ctxbill](https://github.com/cacawaca/ctxbill) · [jsonslim](https://github.com/cacawaca/jsonslim) · [schemabrief](https://github.com/cacawaca/schemabrief) |
+| **Дизайн** | [contrastfix](https://github.com/cacawaca/contrastfix) · [darkgap](https://github.com/cacawaca/darkgap) · [design-direction](https://github.com/cacawaca/design-direction) · [huekit](https://github.com/cacawaca/huekit) · [offgrid](https://github.com/cacawaca/offgrid) · [sloplook](https://github.com/cacawaca/sloplook) · [spriteproof](https://github.com/cacawaca/spriteproof) |
+| **Безопасность** | [hiddenink](https://github.com/cacawaca/hiddenink) · [redactpipe](https://github.com/cacawaca/redactpipe) · [skillguard](https://github.com/cacawaca/skillguard) · [staylane](https://github.com/cacawaca/staylane) |
+| **Код и агенты** | [agentsync](https://github.com/cacawaca/agentsync) · [diffdesk](https://github.com/cacawaca/diffdesk) · [envgap](https://github.com/cacawaca/envgap) · [ghostimport](https://github.com/cacawaca/ghostimport) · [handoff](https://github.com/cacawaca/handoff) · [lazyscan](https://github.com/cacawaca/lazyscan) · [realapi](https://github.com/cacawaca/realapi) · [truexit](https://github.com/cacawaca/truexit) · [winwise](https://github.com/cacawaca/winwise) |
+| **Разработка ИИ-приложений** | [fakellm](https://github.com/cacawaca/fakellm) · [jsonmend](https://github.com/cacawaca/jsonmend) · [mcpcheck](https://github.com/cacawaca/mcpcheck) · [mdchunk](https://github.com/cacawaca/mdchunk) · [minieval](https://github.com/cacawaca/minieval) · [sturdyfetch](https://github.com/cacawaca/sturdyfetch) |
+| **Тексты и данные** | [csvpeek](https://github.com/cacawaca/csvpeek) · [deslop](https://github.com/cacawaca/deslop) · [i18ngap](https://github.com/cacawaca/i18ngap) · [readmeproof](https://github.com/cacawaca/readmeproof) · [srtcheck](https://github.com/cacawaca/srtcheck) |
+<!-- /family -->
 
 MIT

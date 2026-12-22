@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 559" width="1200" height="559" role="img" aria-label="a11ypeek: Accessibility mistakes in HTML, with the fix">
+<clipPath id="c"><rect width="1200" height="559" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="559" fill="#15181B"/>
+<rect width="1200" height="196" fill="#F0785A"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">a11ypeek</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">Accessibility mistakes in HTML, with the fix</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Design</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#F0785A">$</tspan><tspan fill="#fff"> npx github:cacawaca/a11ypeek index.html</tspan></text>
+<text x="48" y="273" xml:space="preserve">index.html</text>
+<text x="48" y="300" xml:space="preserve"></text>
+<text x="48" y="327" xml:space="preserve">  html-lang  WCAG 3.1.1 Language of Page (A)</text>
+<text x="48" y="354" xml:space="preserve">    2:1     <tspan fill="#FF8A7A">error</tspan>    &lt;html&gt; has no lang attribute</text>
+<text x="48" y="381" xml:space="preserve">                     &lt;html&gt;</text>
+<text x="48" y="408" xml:space="preserve">    <tspan fill="#7FD6A4">Fix:</tspan> Set the language of the text, so that a screen reader uses the right voice: &lt;html lang…</text>
+<text x="48" y="435" xml:space="preserve"></text>
+<text x="48" y="462" xml:space="preserve">  click-handler  WCAG 2.1.1 Keyboard (A), 4.1.2 Name, Role, Value (A)</text>
+<text x="48" y="489" xml:space="preserve">    6:3     <tspan fill="#FF8A7A">error</tspan>    &lt;div&gt; reacts to a click but has no role, no tabindex, no keyboard handler</text>
+<text x="48" y="516" xml:space="preserve">                     &lt;div class="card" onclick="openMenu()"&gt;</text>
+</g>
+<rect y="499" width="1200" height="60" fill="url(#f)"/><defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#15181B" stop-opacity="0"/><stop offset="1" stop-color="#15181B"/></linearGradient></defs>
+</g>
+</svg>
